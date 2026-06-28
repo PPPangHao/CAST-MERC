@@ -1,0 +1,7 @@
+numpy
+pandas
+scikit-learn
+torch
+
+# Required only for the original M3Net train.py baseline.
+torch-geometric
